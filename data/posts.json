@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "how-we-met",
+    "title": "How We Met",
+    "date": "2023-10-20",
+    "category": "Memory",
+    "excerpt": "That accidental message that changed everything.",
+    "image": "post1.jpg",
+    "content": "<p>It all began with a message in the middle of a boring day. She replied with a single emoji and somehow it turned into forever.</p>"
+  },
+  {
+    "slug": "midnight-call",
+    "title": "The Midnight Call",
+    "date": "2023-12-05",
+    "category": "Moment",
+    "excerpt": "She stayed online at midnight \u2014 yeah, that one made me melt.",
+    "image": "post2.jpg",
+    "content": "<p>I still remember how she stayed up that night just to wish me. Tiny, stupid things like that felt huge.</p>"
+  },
+  {
+    "slug": "first-trip",
+    "title": "Our First Trip",
+    "date": "2024-04-16",
+    "category": "Travel",
+    "excerpt": "A cramped train, too much laughter, and a sunset we didn't deserve.",
+    "image": "post3.jpg",
+    "content": "<p>We packed badly but laughed a lot. The sunset forgave our poor planning.</p>"
+  },
+  {
+    "slug": "letters",
+    "title": "Letters I Wrote",
+    "date": "2025-02-14",
+    "category": "Letters",
+    "excerpt": "Short, stupid, honest letters I hid in pockets.",
+    "image": "post4.jpg",
+    "content": "<p>Some of these are awkward. Some of these are true. All of them are for you.</p>"
+  }
+]
